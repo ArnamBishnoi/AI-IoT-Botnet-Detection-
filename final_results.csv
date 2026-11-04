@@ -1,0 +1,5 @@
+Test,Model,Accuracy,Precision,Recall,F1-score,False Negatives
+Original,Decision Tree,100.0,100.0,100.0,1.0,0
+Original,Random Forest,100.0,100.0,100.0,1.0,0
+New UDP Attacks,Decision Tree,47.5,100.0,0.25,0.005,1995
+New UDP Attacks,Random Forest,73.79,100.0,50.2,0.6684,996
